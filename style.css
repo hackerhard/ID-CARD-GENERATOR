@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .id-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+        }
+        
+        .id-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #059669, #10b981, #34d399);
+        }
+        
+        .form-input:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; }
+            .id-card { 
+                width: 2.5in; 
+                height: 3.75in; 
+                margin: 0.5in auto;
+                box-shadow: none;
+                border: 2px solid #059669;
+                page-break-inside: avoid;
+            }
+            .container { padding: 0; }
+        }
